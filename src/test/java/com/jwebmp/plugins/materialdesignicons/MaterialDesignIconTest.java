@@ -7,14 +7,12 @@ import static com.jwebmp.plugins.materialdesignicons.MaterialDesignIconSize.*;
 import static com.jwebmp.plugins.materialdesignicons.MaterialDesignIconThemes.*;
 import static com.jwebmp.plugins.materialdesignicons.MaterialDesignIcons.*;
 
-class MaterialDesignIconTest
-{
+class MaterialDesignIconTest {
 
-	@Test
-	void preConfigure()
-	{
-		MaterialDesignIcon icon = new MaterialDesignIcon(TwoTone, contact_mail, $24, Dark);
-		System.out.println();
-		System.out.println(icon.toString(0));
-	}
+    @Test
+    void preConfigure() {
+        MaterialDesignIcon icon = new MaterialDesignIcon(TwoTone, contact_mail, $24, Dark);
+        System.out.println();
+        System.out.println(icon.toString(0));
+    }
 }
