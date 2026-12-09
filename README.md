@@ -8,14 +8,14 @@
 ![Angular](https://img.shields.io/badge/Angular-21-DD0031?logo=angular)
 
 <!-- Tech icons row -->
-![Material Design](https://img.shields.io/badge/Material_Icons-3.0.1-blueviolet)
+![Material Design](https://img.shields.io/badge/material--icons-1.13.14-blueviolet)
 ![JWebMP](https://img.shields.io/badge/JWebMP-2.0-0A7)
 
-900+ official Google Material Design icons for JWebMP applications with 5 theme variants, 4 sizes, and 2 colour schemes. Full CRTP fluent API for icon configuration.
+930+ official Google Material Design icons for JWebMP applications with 5 theme variants, 4 sizes, and 2 colour schemes. Full CRTP fluent API for icon configuration.
 
 Built on [Google Material Design Icons](https://google.github.io/material-design-icons/) · [Angular 21](https://angular.dev/) · [JWebMP Core](https://jwebmp.com/) · JPMS module `com.jwebmp.plugins.materialdesignicons` · Java 25+
 
-**Version: 3.0.1** — Official Google icon set with type-safe Java API.
+**material-icons (npm): 1.13.14** — Official Google icon set with type-safe Java API.
 
 ## Installation
 
@@ -37,7 +37,7 @@ implementation("com.jwebmp.plugins:material-design-icons:2.0.0-SNAPSHOT")
 
 ## Features
 
-- **900+ Official Icons** — Google's official Material Design icon set
+- **930+ Official Icons** (a selection of the 2,200+ ligatures of the font) — Google's official Material Design icon set
 - **5 Theme Variants** — Filled, Outlined, Rounded, TwoTone, Sharp
 - **4 Icon Sizes** — 18px, 24px (default), 36px, 48px
 - **2 Colour Schemes** — Light (dark icon on light bg) and Dark (light icon on dark bg)
@@ -87,15 +87,15 @@ var fluent = new MaterialDesignIcon<>(MaterialDesignIcons.search)
 
 | Theme | CSS Class | Description |
 |-------|-----------|-------------|
-| Filled | `md-filled` | Default solid icon style |
-| Outlined | `md-outlined` | Stroke-only outline style |
-| Rounded | `md-rounded` | Rounded corner variant |
-| TwoTone | `md-twotone` | Primary + secondary colour |
-| Sharp | `md-sharp` | Sharp corner variant |
+| Filled | `material-icons` | Default solid icon style |
+| Outlined | `material-icons-outlined` | Stroke-only outline style |
+| Rounded | `material-icons-round` | Rounded corner variant |
+| TwoTone | `material-icons-two-tone` | Primary + secondary colour |
+| Sharp | `material-icons-sharp` | Sharp corner variant |
 
 ### Size Options
 
-| Size | CSS Class | Pixels |
+| Size | Marker class (also applied as inline font-size) | Pixels |
 |------|-----------|--------|
 | `$18` | `md-18` | 18px |
 | `$24` | `md-24` | 24px (default) |
@@ -111,7 +111,7 @@ var fluent = new MaterialDesignIcon<>(MaterialDesignIcons.search)
 ```
 src/main/java/com/jwebmp/plugins/materialdesignicons/
 ├── MaterialDesignIcon.java                # CRTP icon component (italic-based)
-├── MaterialDesignIcons.java               # Enum with 900+ icon constants
+├── MaterialDesignIcons.java               # Enum with 930+ icon constants
 ├── MaterialDesignIconThemes.java          # Enum: Filled, Outlined, Rounded, TwoTone, Sharp
 ├── MaterialDesignIconSize.java            # Enum: $18, $24, $36, $48
 ├── MaterialDesignIconColours.java         # Enum: Dark, Light
@@ -198,7 +198,7 @@ mvn clean test
 | File | Purpose |
 |------|---------|
 | `MaterialDesignIcon.java` | CRTP icon component with theme/size/colour |
-| `MaterialDesignIcons.java` | Enum with 900+ icons |
+| `MaterialDesignIcons.java` | Enum with 930+ icons |
 | `MaterialDesignIconThemes.java` | 5 theme variants |
 | `MaterialDesignIconSize.java` | 4 size options |
 | `MaterialDesignIconColours.java` | 2 colour schemes |
@@ -229,8 +229,8 @@ mvn clean test
 
 | Aspect | Status |
 |--------|--------|
-| **Version** | 3.0.1 / 2.0.0-SNAPSHOT |
-| **Icons** | 900+ complete |
+| **Version** | material-icons 1.13.14 / 2.0.3-SNAPSHOT |
+| **Icons** | 930+ of the 2,276 ligatures of the font |
 | **Themes** | 5 variants |
 | **Java** | 25 LTS (required) |
 | **Build** | Passing |

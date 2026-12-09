@@ -18,7 +18,7 @@
     <packaging>jar</packaging>
     <version>2.0.3-SNAPSHOT</version>
     <name>Material Design Icons</name>
-    <description>The JWebMP implementation for Material Design Icons</description>
+    <description>JWebMP wrapper for the Google Material Design icon fonts (npm material-icons 1.13.14, Apache-2.0): MaterialDesignIcons ligature constants, the MaterialDesignIcon component with theme, size and colour options, and the npm dependency and stylesheet for Angular builds</description>
     <issueManagement>
         <system>Github</system>
         <url>https://github.com/JWebMP/MaterialDesignIcons</url>

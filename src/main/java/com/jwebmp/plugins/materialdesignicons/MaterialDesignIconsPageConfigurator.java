@@ -14,8 +14,8 @@ import com.jwebmp.core.services.IPageConfigurator;
         pluginName = "MaterialDesignIcons",
         pluginUniqueName = "material-design-icons",
         pluginDescription =
-                "Google Material Design Icons — the official icon set from Google with 900+ icons across 5 themes (Filled, Outlined, Rounded, TwoTone, Sharp).",
-        pluginVersion = "1.13.12",
+                "Google Material Design Icons — the official icon set from Google with a 930+ icon selection across 5 themes (Filled, Outlined, Rounded, TwoTone, Sharp).",
+        pluginVersion = "1.13.14",
         pluginDependancyUniqueIDs = "",
         pluginCategories = "fonts, icons",
         pluginSubtitle = "Official Google Material Design icon set for web applications",
@@ -31,14 +31,25 @@ import com.jwebmp.core.services.IPageConfigurator;
         pluginArtifactId = "material-design-icons",
         pluginModuleName = "com.jwebmp.plugins.materialdesignicons",
         pluginStatus = PluginStatus.Released)
-@TsDependency(value = "material-icons", version = "^1.13.12")
+@TsDependency(value = "material-icons", version = "^1.13.14")
 @NgStyleSheet("node_modules/material-icons/iconfont/material-icons.css")
 public class MaterialDesignIconsPageConfigurator implements IPageConfigurator<MaterialDesignIconsPageConfigurator> {
+    /**
+     * Leaves the page untouched; the dependency and stylesheet are contributed by the class annotations.
+     *
+     * @param page the page being configured
+     * @return the same page
+     */
     @Override
     public IPage<?> configure(IPage<?> page) {
         return page;
     }
 
+    /**
+     * Always enabled.
+     *
+     * @return true
+     */
     @Override
     public boolean enabled() {
         return true;

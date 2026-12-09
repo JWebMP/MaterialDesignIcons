@@ -4,7 +4,8 @@ import com.jwebmp.core.base.interfaces.ICssClassName;
 import com.jwebmp.core.plugins.ComponentInformation;
 
 /**
- * A list of all the ion icons that are available
+ * A selection of the icons of the Google Material Design icon font (npm {@code material-icons}); each constant is
+ * rendered as its ligature name.
  *
  * @author GedMarc
  * @since 26 Feb 2017
@@ -951,6 +952,12 @@ public enum MaterialDesignIcons implements ICssClassName {
 
     MaterialDesignIcons() {}
 
+    /**
+     * The ligature name that the Material Icons font renders as this icon, for example {@code home} or
+     * {@code arrow_back}; the text content of the icon element.
+     *
+     * @return the lower case ligature, without the keyword/digit escape dollar sign
+     */
     @Override
     public String toString() {
         return name().toLowerCase().replaceAll("\\$", "");
