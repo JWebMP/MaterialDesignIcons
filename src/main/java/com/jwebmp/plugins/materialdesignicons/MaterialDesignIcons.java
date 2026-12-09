@@ -962,4 +962,34 @@ public enum MaterialDesignIcons implements ICssClassName {
     public String toString() {
         return name().toLowerCase().replaceAll("\\$", "");
     }
+
+    /**
+     * The ligature that draws this icon in the font of the given theme. It is {@link #toString()} except for the few icons
+     * the package names differently per font: the filled font keeps the legacy names {@code info_outline},
+     * {@code label_outline}, {@code lightbulb_outline} and {@code lock_outline}, which the outlined font does not have (there
+     * the outline is plain {@code info}, {@code label}, {@code lightbulb} and {@code lock}), and {@code pie_chart_outlined},
+     * which only the filled font has (the other fonts name it {@code pie_chart_outline}). Left alone the browser would show
+     * those icons as blank literal text.
+     *
+     * @param theme
+     * 		The font the icon is rendered in, null for the filled font
+     *
+     * @return the ligature name to render as the text of the icon
+     */
+    public String ligatureIn(MaterialDesignIconThemes theme) {
+        String ligature = toString();
+        if (theme == null || theme == MaterialDesignIconThemes.Filled) {
+            return ligature;
+        }
+        if (ligature.equals("pie_chart_outlined")) {
+            return "pie_chart_outline";
+        }
+        if (theme == MaterialDesignIconThemes.Outlined && OUTLINED_FONT_DROPS_OUTLINE_SUFFIX.contains(ligature)) {
+            return ligature.substring(0, ligature.length() - "_outline".length());
+        }
+        return ligature;
+    }
+
+    private static final java.util.Set<String> OUTLINED_FONT_DROPS_OUTLINE_SUFFIX =
+            java.util.Set.of("info_outline", "label_outline", "lightbulb_outline", "lock_outline");
 }

@@ -112,7 +112,7 @@ public class MaterialDesignIcon<J extends MaterialDesignIcon<J>> extends Italic<
             addAttribute("style",
                     "font-size:" + effectiveSize().getPixels() + "px;color:"
                             + (inactive ? effectiveColour().getInactiveColour() : effectiveColour().getColour()) + ";");
-            setText(icon.toString());
+            setText(icon.ligatureIn(effectiveTheme()));
         }
         super.preConfigure();
     }
